@@ -1,0 +1,42 @@
+<html>
+    <meta charset="UTF-8">
+</body>
+  ข้อมูลนิสิต
+  <p>ชื่อ-นามสกุล: Nutpakun Thongboon</p>
+  <p>สาขา: DisTech</p>
+  <p>รหัสนิสิต: 6830202116</p>
+
+  <script>
+    var age = 19;
+    var day = "จันทร์";
+
+    document.write("อายุ: " + age + " ปี");
+
+    if (age < 20) {
+      document.write("ฉันยังไม่บรรลุนิติวะ");
+    } else if (age == 20) {
+      document.write("ฉันเพิ่งบรรลุนิติภาวะพาวะ");
+    } else if (age > 20) {
+      document.write("ฉันบรรลุนิติภาวะแล้ว");
+    }
+
+    if (age != 20) {
+      document.write("อายุไม่เท่ากับ 20 ปี<br>")
+    } else {
+      document.write("อายุเท่ากับ 20 ปี<br><br>");
+    }
+
+    document.write("เกิดวัน" + day + " ขับรถยี่ห้อ: ");
+    switch (day) {
+      case "อาทิตย์": document.write("Harley Davidson"); break;
+      case "จันทร์": document.write("Ferrari"); break;
+      case "อังคาร": document.write("Ducati"); break;
+      case "พุธ": document.write("Toyota"); break;
+      case "พฤหัสบดี": document.write("BMW"); break;
+      case "ศุกร์": document.write("Saab"); break;
+      case "เสาร์": document.write("Ford"); break;
+      default: document.write("ไม่พบข้อมูล");
+    }
+  </script>
+  </body>
+</html>
