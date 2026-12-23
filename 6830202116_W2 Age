@@ -1,0 +1,10 @@
+<html>
+<body>
+
+  <script>
+    var age = (10 + 10 - 1) * 2 / 2;
+    document.write("Age = " + age);
+  </script>
+
+</body>
+</html>
